@@ -1,0 +1,168 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: rgb(4, 45, 107);
+    text-align: center;
+}
+
+/* Header */
+header {
+    background-color: rgb(12, 32, 75);
+    padding: 25px;
+}
+
+header h1 {
+    color: white;
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: lightblue;
+    font-size: 20px;
+}
+
+/* Navigation */
+nav {
+    background-color: rgb(184, 213, 216);
+    padding: 18px;
+}
+
+nav a {
+    color: rgb(4, 45, 107);
+    text-decoration: none;
+    font-size: 22px;
+    padding: 15px 25px;
+    display: inline-block;
+}
+
+nav a:hover {
+    background-color: rgb(105, 158, 233);
+    color: white;
+    border-radius: 8px;
+}
+
+/* Welcome Section */
+.welcome {
+    background: linear-gradient(135deg, rgb(105, 158, 233), rgb(25, 83, 160));
+    padding: 70px 20px;
+}
+
+.welcome h1 {
+    color: white;
+    font-size: 40px;
+}
+
+.welcome p {
+    color: white;
+    font-size: 22px;
+}
+
+button {
+    background-color: white;
+    color: rgb(4, 45, 107);
+    border: none;
+    padding: 14px 30px;
+    font-size: 18px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: rgb(4, 45, 107);
+    color: white;
+}
+
+h2 {
+    color: white;
+    font-size: 38px;
+    margin-top: 45px;
+}
+
+.course-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    padding: 25px;
+}
+
+.courses {
+    background-color: rgb(97, 162, 162);
+    width: 250px;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    transition: 0.3s;
+}
+
+.courses:hover {
+    transform: translateY(-10px);
+    background-color: rgb(130, 190, 190);
+}
+
+.courses h1 {
+    color: rgb(4, 45, 107);
+    font-size: 30px;
+}
+
+.courses p {
+    color: white;
+    font-size: 18px;
+}
+
+/* About Section */
+.us {
+    background-color: rgb(230, 240, 250);
+    padding: 40px 20px;
+    margin-top: 40px;
+}
+
+.us h1 {
+    color: rgb(4, 45, 107);
+    font-size: 35px;
+}
+
+.us p {
+    color: rgb(50, 70, 100);
+    font-size: 20px;
+}
+
+/* Footer */
+footer {
+    background-color: rgb(12, 32, 75);
+    color: white;
+    padding: 20px;
+    font-size: 18px;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 600px) {
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    nav a {
+        font-size: 17px;
+        padding: 10px;
+    }
+
+    .welcome {
+        padding: 40px 15px;
+    }
+
+    .welcome h1 {
+        font-size: 28px;
+    }
+
+    .course-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .courses {
+        width: 75%;
+    }
+}
